@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Онлайн шақырулар | Цифрлық приглашения</title>
+    <meta
+      name="description"
+      content="Красивые онлайн шақырулар для свадьбы, қыз ұзату, тұсаукесер, беташар, мерейтой и туған күн."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <div class="ornament ornament-left" aria-hidden="true"></div>
+      <div class="ornament ornament-right" aria-hidden="true"></div>
+      <div class="sparkles" aria-hidden="true"></div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">Цифрлық той шақыру</p>
+        <h1>Онлайн шақырулар</h1>
+        <p class="hero-subtitle">
+          Свадьба, қыз ұзату, тұсаукесер және басқа тойларға арналған әдемі
+          цифрлық шақырулар
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#request">Оставить заявку</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section events reveal" aria-labelledby="events-title">
+        <div class="section-heading">
+          <p class="eyebrow">Іс-шаралар</p>
+          <h2 id="events-title">Для каких мероприятий?</h2>
+          <p>Подберем атмосферу, текст и визуальный стиль под ваш особенный день.</p>
+        </div>
+        <div class="event-grid">
+          <article class="event-card">Свадьба</article>
+          <article class="event-card">Қыз ұзату</article>
+          <article class="event-card">Тұсаукесер</article>
+          <article class="event-card">Беташар</article>
+          <article class="event-card">Мерейтой</article>
+          <article class="event-card">Туған күн</article>
+          <article class="event-card wide">Басқа іс-шара</article>
+        </div>
+      </section>
+
+      <section class="section request reveal" id="request" aria-labelledby="request-title">
+        <div class="request-card">
+          <div class="request-intro">
+            <p class="eyebrow">Заявка</p>
+            <h2 id="request-title">Оставить заявку</h2>
+            <p>
+              Заполните данные, и мы получим аккуратно оформленное сообщение в WhatsApp.
+              После этого уточним детали и подберем дизайн.
+            </p>
+          </div>
+
+          <form class="form" id="requestForm">
+            <label>
+              <span>Тип мероприятия</span>
+              <select name="eventType" required>
+                <option value="" selected disabled>Выберите тип</option>
+                <option>Свадьба</option>
+                <option>Қыз ұзату</option>
+                <option>Тұсаукесер</option>
+                <option>Беташар</option>
+                <option>Мерейтой</option>
+                <option>Туған күн</option>
+                <option>Басқа іс-шара</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Имя клиента</span>
+              <input name="clientName" type="text" placeholder="Например, Аружан" required />
+            </label>
+
+            <label>
+              <span>Номер WhatsApp</span>
+              <input name="clientPhone" type="tel" placeholder="+7 777 000 00 00" required />
+            </label>
+
+            <label>
+              <span>Дата мероприятия</span>
+              <input name="eventDate" type="text" inputmode="numeric" placeholder="Например, 25.08.2026" required />
+            </label>
+
+            <label>
+              <span>Время мероприятия</span>
+              <input name="eventTime" type="time" required />
+            </label>
+
+            <label>
+              <span>Название ресторана / места</span>
+              <input name="placeName" type="text" placeholder="Например, Royal Palace" />
+            </label>
+
+            <label class="full">
+              <span>Адрес</span>
+              <input name="address" type="text" placeholder="Город, улица, номер" />
+            </label>
+
+            <label>
+              <span>Язык приглашения</span>
+              <select name="language" required>
+                <option value="" selected disabled>Выберите язык</option>
+                <option>Қазақша</option>
+                <option>Русский</option>
+                <option>Оба</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Желаемый стиль</span>
+              <select name="style" required>
+                <option value="" selected disabled>Выберите стиль</option>
+                <option>Нежный</option>
+                <option>Премиум</option>
+                <option>Минимал</option>
+                <option>Ұлттық</option>
+                <option>Романтичный</option>
+              </select>
+            </label>
+
+            <label class="full">
+              <span>Дополнительные пожелания</span>
+              <textarea name="wishes" rows="4" placeholder="Музыка, цвета, фото, особые детали"></textarea>
+            </label>
+
+            <button class="button primary submit" type="submit">Отправить заявку в WhatsApp</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Онлайн шақырулар на заказ</p>
+      <div>
+        <a href="https://wa.me/77064109743" target="_blank" rel="noreferrer">WhatsApp</a>
+        <a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
